@@ -7,7 +7,7 @@
 3. make a free account at https://finnhub.io to get api key
 and copy api key from it
 
-4. create the file `src/main/resources/finnhub.properties` with one line `finnhub.api.key=YOUR_API_KEY`
+4. create the folder `src/main/resources` and in it a file `finnhub.properties` with one line `finnhub.api.key=YOUR_API_KEY`
 
 5. open a terminal in project folder (one with pom.xml), run `mvn clean javafx:run`
 
